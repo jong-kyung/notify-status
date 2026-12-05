@@ -68,9 +68,9 @@
     "prepare": "vp config"
   },
   "devDependencies": {
-    "@napi-rs/cli": "^3.10.12",
-    "@types/node": "^24.19.2",
-    "electron": "^44.10.2",
+    "@napi-rs/cli": "^3.11.1",
+    "@types/node": "^24.19.4",
+    "electron": "^44.12.0",
     "typescript": "~7.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
